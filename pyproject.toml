@@ -53,3 +53,8 @@ test = [
 [tool.setuptools.packages.find]
 include = ["keynox", "keynox.*"]
 namespaces = false
+
+[project.urls]
+Homepage = "https://github.com/esmaeili7/keynox"
+Repository = "https://github.com/esmaeili7/keynox"
+
