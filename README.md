@@ -11,6 +11,11 @@ Keynox requires Python 3.11 or newer. From a checkout of this repository, run:
 python -m pip install .
 ```
 
+or
+
+```bash
+pip install keynox
+```
 ## Protect a FastAPI route
 
 Save this example as `app.py`. Set the JWKS URL, allowed host, issuer, and audience
