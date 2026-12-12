@@ -1,0 +1,55 @@
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "keynox"
+version = "0.1.0"
+description = "JWT authentication and route-level authorization for FastAPI"
+readme = "README.md"
+requires-python = ">=3.11"
+
+authors = [
+    { name = "Sajjad Esmaeili", email = "esmaeilixyz@gmail.com" },
+]
+
+keywords = [
+    "fastapi",
+    "jwt",
+    "authentication",
+    "authorization",
+    "iam",
+    "security",
+]
+
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Framework :: FastAPI",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Security",
+]
+
+dependencies = [
+    "fastapi>=0.167.0,<0.168",
+    "pydantic>=2.14.4,<3",
+    "python-jose[cryptography]>=3.5.0,<4",
+    "redis>=8.2.0,<9",
+    "requests>=2.34.2,<3",
+    "starlette>=1.10.0,<2",
+]
+
+[project.optional-dependencies]
+test = [
+    "rsa>=4.9.1,<5",
+]
+
+[tool.setuptools.packages.find]
+include = ["keynox", "keynox.*"]
+namespaces = false
